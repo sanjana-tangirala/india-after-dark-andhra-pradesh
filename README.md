@@ -161,5 +161,5 @@ Derived data files in this repository (`metadata.csv`, `*.npy`) are shared under
 
 ## AI use and collaboration disclosure
 
-- **AI tools:** Claude (Anthropic) was used for brainstorming the project idea, writing and debugging code, and explaining methods. All results were run, checked and interpreted by the author. <!-- edit to match what you actually did -->
-- **Group work:** <!-- list group members and who did what; note that each member submits their own project -->
+- **AI tools:** Claude (Anthropic) was used to help further develop the project idea, writing and debugging code for pythpn and the apps, and explain the methods, while I directed the work with my own ideas and feedback. I chose the topic and region, set up Google Earth Engine and ran the data export, ran every script on my own computer, tested the apps, made the 3D Krea world from my own photos with World Labs, took the screenshots, and checked and interpreted the results used in the report. 
+- **Group work:** This is my individual project.
