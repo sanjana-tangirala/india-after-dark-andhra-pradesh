@@ -9,3 +9,5 @@ matplotlib
 scikit-learn
 pydeck
 plotly
+umap-learn
+earthengine-api
