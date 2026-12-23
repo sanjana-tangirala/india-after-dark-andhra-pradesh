@@ -107,8 +107,8 @@ india-after-dark/
 Requires **Python 3.10+**.
 
 ```bash
-git clone https://github.com/<your-username>/india-after-dark.git
-cd india-after-dark
+git clone https://github.com/sanjana-tangirala/india-after-dark-andhra-pradesh.git
+cd india-after-dark-andhra-pradesh
 python -m venv venv
 # Windows:  venv\Scripts\activate      macOS/Linux:  source venv/bin/activate
 pip install -r requirements.txt
