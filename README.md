@@ -38,6 +38,10 @@ Built for the *Visual Intelligence Studio* mini project (Visual AI course, Krea 
 **Gradio: the same data and logic in the Gradio app**
 ![Gradio app](docs/gradio.png)
 
+**Krea University in 3D (Gaussian splat using my own photos, opened from Sri City on the map)**
+
+https://github.com/user-attachments/assets/84f6f421-32e0-4915-a182-617ac07bd151
+
 ---
 
 ## Dataset
