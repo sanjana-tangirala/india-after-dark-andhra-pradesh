@@ -1,0 +1,7 @@
+cluster_norm,name,squares,brightness_2016,brightness_2025,growth,population,top_districts,landmarks,share_of_state
+3,Brighter · fast growth,2182,0.844,1.983,0.455,16025510.253,"Guntur, Krishna, East Godavari","Rajahmundry, Kakinada, Guntur, Kurnool, Anantapur, Sri City (Krea University)",0.12
+0,Brighter · slow growth,576,1.526,1.762,0.094,6010095.166,"Potti Sriramulu Nellore, Guntur, Visakhapatnam","Visakhapatnam, Vijayawada, Amaravati, Nellore, Tirupati",0.032
+4,Medium · fast growth,4275,0.356,0.948,0.359,11376651.458,"Krishna, Kurnool, West Godavari",,0.236
+1,Medium · steady growth,6624,0.174,0.566,0.279,7732180.731,"Anantapur, Prakasam, Kurnool",,0.366
+2,Dimmer · slow growth,1664,0.153,0.512,0.252,1615887.119,"Y S R Kadapa, Anantapur, Prakasam",,0.092
+5,Dimmer · steady growth,2788,0.13,0.465,0.257,3442182.93,"Visakhapatnam, East Godavari, Vizianagaram",,0.154

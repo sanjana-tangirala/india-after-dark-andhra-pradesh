@@ -1,0 +1,21 @@
+# local environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# secrets (never upload)
+.env
+.streamlit/secrets.toml
+*.json.key
+
+# large or reproducible files (re-create with export_earth_engine.py and prepare_dataset.py)
+data/ap_nightlights.csv
+thumbnails/
+
+# Gradio / OS clutter
+.gradio/
+flagged/
+.DS_Store
+Thumbs.db

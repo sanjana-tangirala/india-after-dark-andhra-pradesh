@@ -1,0 +1,20 @@
+Compared the 10 most similar squares for 2,000 randomly chosen squares.
+
+1. Do the feature sets agree on which places are similar?
+   (share of look-alikes that are the same under both feature sets)
+     raw vs norm : 34% of look-alikes in common
+     raw vs stats: 5% of look-alikes in common
+    norm vs stats: 4% of look-alikes in common
+
+2. How local is similarity? (share of look-alikes in the same district)
+   chance (random squares): 9%
+     raw: 63%  (7.4x chance)
+    norm: 76%  (8.8x chance)
+   stats: 22%  (2.6x chance)
+
+3. Did neighbouring squares grow alike? (Moran's I on growth 2016-2025, 8 map neighbours)
+   Moran's I = 0.468   (random arrangement would give about 0.000; p = 0.005)
+   Verdict: YES - strong: neighbouring squares grew at clearly similar rates.
+
+Reading: a low agreement means the feature sets define 'similar' differently;
+a same-district share far above chance means places tend to develop like their neighbours.

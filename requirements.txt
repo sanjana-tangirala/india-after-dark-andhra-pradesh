@@ -1,0 +1,11 @@
+streamlit>=1.40
+streamlit-image-coordinates
+gradio>=5.0
+embedding-atlas
+pandas
+numpy
+pillow
+matplotlib
+scikit-learn
+pydeck
+plotly

@@ -1,0 +1,29 @@
+Squares: 18,109 (3 km each) across 13 districts
+
+Squares brighter in 2025 than 2016: 99%
+State median brightness: 0.24 (2016) -> 0.68 (2025)
+Convergence (2016 brightness vs growth correlation): +0.026  (no catching up: dim and bright places grew at similar rates)
+
+Regions:
+  North Andhra     2,621 squares | light per 1,000 people 0.368 | median growth +0.292
+  Coastal Andhra   8,016 squares | light per 1,000 people 0.399 | median growth +0.282
+  Rayalaseema      7,472 squares | light per 1,000 people 0.478 | median growth +0.301
+
+Fastest-growing districts (median growth):
+  Srikakulam                +0.364
+  West Godavari             +0.352
+  Krishna                   +0.348
+  Chittoor                  +0.333
+  Kurnool                   +0.310
+
+Development groups (largest share first):
+  Medium · steady growth       37% of squares | top: Anantapur, Prakasam, Kurnool
+  Medium · fast growth         24% of squares | top: Krishna, Kurnool, West Godavari
+  Dimmer · steady growth       15% of squares | top: Visakhapatnam, East Godavari, Vizianagaram
+  Brighter · fast growth       12% of squares | top: Guntur, Krishna, East Godavari
+  Dimmer · slow growth         9% of squares | top: Y S R Kadapa, Anantapur, Prakasam
+  Brighter · slow growth       3% of squares | top: Potti Sriramulu Nellore, Guntur, Visakhapatnam
+
+Sri City (Krea University), AP_17143: brightness 7.72 -> 11.78 (+53%)
+  10 look-alikes (raw): 30% in Chittoor; districts: Guntur, Chittoor, Anantapur, Kurnool, Krishna, Srikakulam
+  10 look-alikes (norm): 70% in Chittoor; districts: Chittoor, Y S R Kadapa, Kurnool, Anantapur
