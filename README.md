@@ -1,10 +1,14 @@
 # India After Dark: Andhra Pradesh
+**Student:** Sanjana Tangirala · BSc (Hons) Data Science, Krea University
+**Course:** Visual AI, Visual Intelligence Studio mini project, December 2026
 
 **Ten years of satellite night lights, turned into 18,109 images you can explore.**
 
 Every 3 km square of Andhra Pradesh becomes a small *night-light fingerprint*: a 10 × 12 picture of its monthly brightness from 2016 to 2025 (rows = years, columns = months, dark purple = dark, yellow = bright). The fingerprints are then compared, grouped and arranged in similarity grids, so patterns of development across the state become visible at a glance.
 
-Built for the *Visual Intelligence Studio* mini project (Visual AI course, Krea University). Option B: data from another domain (satellite radiance, economics/geography) converted into a visual representation.
+Built for the *Visual Intelligence Studio* mini project (Visual AI course, Krea University). The source is monthly VIIRS satellite composites, images of Earth at night in which each pixel is a brightness measurement. I extracted 120 monthly values for each 3 km square and turned them into fingerprint images, so ten years of change in a place can be seen at a glance, and thousands of places can be compared side by side in a grid instead of in tables of numbers.
+
+The project is interdisciplinary, combining **economics** and **data science**. Economists use night-time light as a proxy for economic activity, especially where local income data is scarce. Data science and visual AI methods (similarity search, UMAP and t-SNE, k-means and spatial statistics) then compare all 18,109 places, showing which areas grew, which stayed dark and whether poorer areas caught up.
 
 ![Map grid: every square of Andhra Pradesh as its fingerprint](outputs/grid_map.png)
 
@@ -78,7 +82,25 @@ The processed, much smaller files are included so the apps run **without** Googl
 The raw export (`data/ap_nightlights.csv`) and the 18,109 fingerprint PNGs (`thumbnails/`) are **not** uploaded because they're large. Re-create them with the steps below.
 
 ---
+## How it works: features, similarity and grid arrangements
 
+**Feature extraction.** Each square's 120 monthly brightness values (log scale, cloudy months filled in) become three feature sets, cached as `.npy` files:
+- **Raw**: the 120 values as they are, describing *how bright* a place is and when.
+- **Normalised**: each square scaled to its own average and spread, describing only the *pattern of change*, whatever the brightness.
+- **Summary statistics**: a few numbers per square (brightness 2016 and 2025, growth, trend, year of biggest jump, lockdown change, light per person).
+
+**Similarity.** Raw fingerprints are compared by distance: similarity = 1 / (1 + RMS difference), so places with similar brightness values match. Normalised and summary features are compared by cosine similarity, so places whose numbers rise and fall together match. Clicking a square highlights its 10 most similar squares.
+
+**Grid arrangements** (every square becomes one tile in a grid):
+- **Raster**: squares in ID order, north to south and west to east.
+- **Random**: squares shuffled, as a baseline with no structure.
+- **Similarity (UMAP)** and **Similarity (t-SNE)**: the feature set is reduced to 2D with UMAP or t-SNE, then snapped to a grid with a RasterFairy-style method, so similar squares sit next to each other.
+- **Growth**: squares sorted by growth from 2016 to 2025.
+- **Map**: each square placed at its real position (UTM coordinates), forming a map of Andhra Pradesh.
+
+**Development groups.** k-means (k = 6) on the chosen feature set; the groups are named automatically from their typical brightness and growth.
+
+**Spatial test.** Moran's I on growth, with each square's 8 neighbours on the map, to check whether neighbouring places grew alike.
 ## Repository structure
 
 ```
@@ -159,7 +181,9 @@ python findings.py
 - **Regions:** North Andhra has the least light per person (0.368 per 1,000 people, against 0.478 in Rayalaseema), yet contains the fastest-growing district (Srikakulam).
 - **Representation matters:** raw and normalised fingerprints share only 34% of look-alikes, and summary statistics share 4–5% with either.
 - **Sri City (Krea University)**: brightness 7.7 to 11.8 (+53%). By brightness it now resembles district towns across the state; by pattern of change, its look-alikes are mostly in Chittoor.
+- **Development groups on the map:** each square coloured by its group (normalised fingerprints). Similar places sit together, showing that development spreads locally.
 
+![Development groups on the map](outputs/findings/groups_map.png)
 See the project report for the full discussion and limitations. For example, neighbouring squares share cloudy months, and night light is a proxy for development, not a direct measure.
 
 ---
