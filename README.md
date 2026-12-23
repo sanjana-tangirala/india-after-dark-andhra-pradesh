@@ -113,6 +113,19 @@ python -m venv venv
 # Windows:  venv\Scripts\activate      macOS/Linux:  source venv/bin/activate
 pip install -r requirements.txt
 ```
+## Run the native Python version (uses the included cached files)
+
+The analysis runs as plain Python scripts in the virtual environment, without any web app:
+
+```bash
+python visual_analysis.py    # makes the 6 development groups (k-means) and prints a summary
+python grid_generator.py     # saves every grid arrangement, the Sri City look-alikes and the snap-to-grid GIFs to outputs/
+python findings.py           # saves the key numbers, method comparison and groups map to outputs/findings/
+```
+
+Open the `outputs/` folder to see the results. Every grid is saved as a PNG (raster, random, similarity by UMAP and t-SNE, growth and map), along with the most similar squares to Sri City under each feature set.
+
+> **Windows note:** if `venv\Scripts\activate` is blocked, run `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` once in PowerShell, then try again.
 
 ## Run the apps (uses the included cached files)
 
