@@ -1,6 +1,7 @@
 # India After Dark: Andhra Pradesh
 **Student:** Sanjana Tangirala · BSc (Hons) Data Science, Krea University
 **Course:** Visual AI, Visual Intelligence Studio mini project, December 2026
+**Report:** [Visual Data Exploration Report (PDF)](docs/Sanjana_Tangirala_India_After_Dark_Report.pdf)
 
 **Ten years of satellite night lights, turned into 18,109 images you can explore.**
 
