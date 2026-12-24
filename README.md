@@ -2,7 +2,7 @@
 **Student:** Sanjana Tangirala · BSc (Hons) Data Science, Krea University
 **Course:** Visual AI, Visual Intelligence Studio mini project, December 2026
 **Report:** [Visual Data Exploration Report (PDF)](docs/Sanjana_Tangirala_India_After_Dark_Report.pdf)
-
+**Video:** [Watch on YouTube](https://youtu.be/4XFaTVD_kgs)
 **Ten years of satellite night lights, turned into 18,109 images you can explore.**
 
 Every 3 km square of Andhra Pradesh becomes a small *night-light fingerprint*: a 10 × 12 picture of its monthly brightness from 2016 to 2025 (rows = years, columns = months, dark purple = dark, yellow = bright). The fingerprints are then compared, grouped and arranged in similarity grids, so patterns of development across the state become visible at a glance.
